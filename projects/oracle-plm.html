@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oracle PLM Mobile — Srichand Manoor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo"><span class="nav__logo-name">Srichand Manoor</span><span class="nav__logo-sub">Design · Leadership</span></a>
+      <ul class="nav__links">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#leadership">Leadership</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../assets/Srichand_Resume.pdf" target="_blank" class="nav__cta">Resume</a></li>
+      </ul>
+      <button class="nav__burger" aria-label="Toggle menu" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CASE HERO -->
+  <div class="case-hero">
+    <a href="../index.html#work" class="case-hero__back">← Back to Work</a>
+    <div class="case-hero__meta">
+      <span class="tag">Oracle</span>
+      <span class="tag">Lead Designer</span>
+      <span class="tag">Enterprise · iPad</span>
+    </div>
+    <h1>Oracle PLM <mark>Mobile</mark></h1>
+    <p class="case-hero__lead">Brought complex Product Lifecycle Management workflows to the iPad — designed for engineers and quality teams on the shop floor, not at a desk. An iPad-native experience for ideas, approvals, quality, and analytics.</p>
+    <dl class="case-hero__stats">
+      <div><dt>Role</dt><dd>Lead Designer</dd></div>
+      <div><dt>Platform</dt><dd>iPad · iOS</dd></div>
+      <div><dt>Domain</dt><dd>Product Lifecycle Management</dd></div>
+      <div><dt>Context</dt><dd>Oracle Cloud Applications</dd></div>
+    </dl>
+  </div>
+
+  <!-- HERO IMAGE -->
+  <div style="max-width:1180px; margin: 0 auto; padding: 0 1.5rem;">
+    <figure class="case-image">
+      <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-02.jpg" alt="Oracle PLM Mobile iPad app — Ideas overview">
+      <figcaption>Oracle PLM Mobile — iPad-native experience for product lifecycle workflows</figcaption>
+    </figure>
+  </div>
+
+  <div class="case-body">
+
+    <!-- OVERVIEW -->
+    <div class="case-section">
+      <h2>Overview</h2>
+      <p>Oracle PLM (Product Lifecycle Management) is a complex enterprise system used by engineers, product managers, and quality teams to manage the full lifecycle of a product — from ideation through design, manufacture, and retirement. At the time, the product existed only as a dense desktop web application optimised for office use.</p>
+      <p>I led the design for Oracle PLM Mobile — an iPad-native experience that brought critical PLM workflows to the shop floor, enabling engineers and quality personnel to access, contribute to, and act on product data without returning to a workstation.</p>
+    </div>
+
+    <!-- CHALLENGE -->
+    <div class="case-section">
+      <h2>The Challenge</h2>
+      <p>Enterprise PLM systems are notoriously complex. The challenge was not just to port a desktop experience to a tablet — it was to rethink which workflows made sense in a mobile context and design for the constraints of that environment:</p>
+      <ul>
+        <li>Engineers on the shop floor needed access to quality data, change approvals, and product ideas without returning to their workstations.</li>
+        <li>The existing desktop UI was designed for keyboard-and-mouse, with dense data tables and multi-panel navigation that did not translate to touch interaction.</li>
+        <li>Oracle's design system had no established tablet patterns — this project helped pioneer them.</li>
+        <li>The workflow spanned multiple user roles: idea submitters, reviewers, approvers, and quality auditors — each needing a tailored view of the same data.</li>
+      </ul>
+    </div>
+
+    <!-- APPROACH -->
+    <div class="case-section">
+      <h2>Approach</h2>
+      <p>I began by auditing the full desktop PLM experience and identifying which workflows had the highest value in a mobile context. Through stakeholder interviews and contextual inquiry with engineering teams, four modules emerged as highest priority: Ideas, Approvals, Quality, and Analytics.</p>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="process-step__num">01</div>
+          <div class="process-step__label">Audit</div>
+          <div class="process-step__desc">Desktop workflows · User needs</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">02</div>
+          <div class="process-step__label">Prioritise</div>
+          <div class="process-step__desc">Mobile-first use cases</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">03</div>
+          <div class="process-step__label">Pattern</div>
+          <div class="process-step__desc">iPad interaction patterns</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">04</div>
+          <div class="process-step__label">Validate</div>
+          <div class="process-step__desc">Usability testing · Iteration</div>
+        </div>
+      </div>
+
+      <p>A key design decision was using a <strong>split navigation model</strong> — a persistent left panel showing counts and categories, and a master-detail layout for content — which made efficient use of the iPad's larger screen while keeping interaction patterns familiar to iOS users.</p>
+    </div>
+
+    <!-- SOLUTION -->
+    <div class="case-section">
+      <h2>The Solution</h2>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2rem; margin-bottom:0.5rem;">Ideas Module</h3>
+      <p>The Ideas module allowed any team member to submit, browse, and vote on product improvement ideas. The main view used a card-based layout with cover images, titles, and social signals (likes, dislikes, comments) to surface trending and recent ideas at a glance. Status badges — In Review, Implemented, Rejected — gave users instant context without opening each record.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-02.jpg" alt="Ideas overview with categories and social signals">
+          <figcaption>Ideas overview — trending and recent ideas with social voting</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-05.jpg" alt="Ideas filter and status view">
+          <figcaption>Filtering by status — All, Draft, In Review, Implemented, Rejected</figcaption>
+        </figure>
+      </div>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2.5rem; margin-bottom:0.5rem;">Idea Detail &amp; Actions</h3>
+      <p>Each idea opened into a master-detail view showing the full description, media gallery, comment thread, and reviewer actions. Approvers could approve, reject, or escalate directly from the iPad — removing the need to return to a desktop for routine decisions.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-03.jpg" alt="Idea detail view">
+          <figcaption>Idea detail — full context with comments and reviewer actions</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-04.jpg" alt="Idea submission form">
+          <figcaption>Submit an idea — structured input optimised for touch</figcaption>
+        </figure>
+      </div>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2.5rem; margin-bottom:0.5rem;">Approvals &amp; Quality</h3>
+      <p>The Approvals and Quality modules gave reviewers a streamlined queue-based interface. Rather than replicate the desktop's multi-column table, I designed a feed layout that surfaced the most critical items first, with inline actions for common decisions — keeping approvers in flow without navigating deep into individual records.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-06.jpg" alt="Approvals module">
+          <figcaption>Approvals — action-oriented queue for change requests</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-07.jpg" alt="Quality module">
+          <figcaption>Quality — defect tracking and resolution flow</figcaption>
+        </figure>
+      </div>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2.5rem; margin-bottom:0.5rem;">Analytics</h3>
+      <p>The Analytics module brought key PLM metrics — idea pipeline, approval velocity, quality trends — into an at-a-glance dashboard. Charts were designed for readability on a 10-inch screen, with touch-optimised drill-down for deeper data exploration.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-08.jpg" alt="Analytics dashboard">
+          <figcaption>Analytics — PLM pipeline and quality metrics at a glance</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2016/09/PLM-Mobile-4_iPad_Wireframes_Final-09.jpg" alt="Analytics detail view">
+          <figcaption>Drill-down analytics — touch-native data exploration</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- OUTCOME -->
+    <div class="case-section">
+      <h2>Outcome</h2>
+      <p>Oracle PLM Mobile established a new pattern for how Oracle approached enterprise mobility — prioritising task completion over feature parity with the desktop. Key outcomes:</p>
+      <ul>
+        <li>First iPad-native experience for Oracle PLM Cloud, enabling shop floor and field access to product data.</li>
+        <li>Interaction patterns developed for this project were adopted into Oracle's broader mobile design language.</li>
+        <li>Reduced approval turnaround time by enabling reviewers to act directly from the shop floor.</li>
+        <li>Demonstrated that complex enterprise workflows could be adapted — not just scaled down — for touch-first use.</li>
+      </ul>
+    </div>
+
+    <div class="case-quote">
+      <p>"Enterprise software on a tablet is not about shrinking the desktop — it's about redesigning around what people actually need to do in that context."</p>
+    </div>
+
+    <!-- NAV -->
+    <div style="display:flex; justify-content:space-between; align-items:center; padding-top:3rem; border-top:1px solid var(--gray-200);">
+      <a href="philips-aha.html" class="btn btn--ghost">← Philips AHA App</a>
+      <a href="oracle-procurement.html" class="btn btn--primary">Next: Oracle Procurement Cloud →</a>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <p class="footer__name">Srichand Manoor</p>
+          <p>User Experience Design Leader · srichandm@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

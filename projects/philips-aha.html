@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philips Connected Pulse — AHA App — Srichand Manoor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo"><span class="nav__logo-name">Srichand Manoor</span><span class="nav__logo-sub">Design · Leadership</span></a>
+      <ul class="nav__links">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#leadership">Leadership</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../assets/Srichand_Resume.pdf" target="_blank" class="nav__cta">Resume</a></li>
+      </ul>
+      <button class="nav__burger" aria-label="Toggle menu" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CASE HERO -->
+  <div class="case-hero">
+    <a href="../index.html#work" class="case-hero__back">← Back to Work</a>
+    <div class="case-hero__meta">
+      <span class="tag">Philips Connected Pulse</span>
+      <span class="tag">Lead Designer</span>
+      <span class="tag">Healthcare · Mobile</span>
+    </div>
+    <h1>American Heart Association <mark>App</mark></h1>
+    <p class="case-hero__lead">Led design for Philips' Connected Pulse platform — a clinical-grade Android app enabling home care providers to manage patient visits, record vital measurements, and assess CHF risk levels across Asia, EMEA, and Africa markets.</p>
+    <dl class="case-hero__stats">
+      <div><dt>Role</dt><dd>Lead Designer</dd></div>
+      <div><dt>Platform</dt><dd>Android Mobile</dd></div>
+      <div><dt>Context</dt><dd>Philips Connected Health</dd></div>
+      <div><dt>Markets</dt><dd>Asia · EMEA · Africa</dd></div>
+    </dl>
+  </div>
+
+  <!-- HERO IMAGE -->
+  <div style="max-width:1180px; margin: 0 auto; padding: 0 1.5rem;">
+    <figure class="case-image">
+      <img src="../assets/images/uploads/2018/12/Artboard.jpg" alt="Philips Connected Pulse AHA App overview">
+      <figcaption>Philips Connected Pulse — American Heart Association App for home care providers</figcaption>
+    </figure>
+  </div>
+
+  <div class="case-body">
+
+    <!-- OVERVIEW -->
+    <div class="case-section">
+      <h2>Overview</h2>
+      <p>The Philips Connected Pulse platform was built to enable home care providers — nurses and community health workers — to deliver high-quality clinical care outside hospital walls. The American Heart Association App was the cornerstone of this platform: a purpose-built Android application enabling care providers to manage patient visits, record vital measurements, and track Congestive Heart Failure (CHF) risk in real time.</p>
+      <p>I led the design direction, co-created the value proposition, and worked closely with clinical subject matter experts and engineering teams to shape an experience that worked in the field — where connectivity is unreliable, time is scarce, and patient safety is paramount.</p>
+    </div>
+
+    <!-- CHALLENGE -->
+    <div class="case-section">
+      <h2>The Challenge</h2>
+      <p>Home care providers working in markets across Asia, EMEA, and Africa faced a fragmented set of challenges:</p>
+      <ul>
+        <li>Patient visit data was recorded on paper or in disconnected systems, leading to errors and delays in clinical decisions.</li>
+        <li>Vital measurements required manual entry after Bluetooth-paired device readings, creating friction in the clinical workflow.</li>
+        <li>CHF risk assessment had no standardised, in-visit tool — providers had to reference external protocols.</li>
+        <li>Connectivity in target markets was inconsistent, requiring the app to function reliably offline.</li>
+      </ul>
+      <p>The design had to serve a clinically rigorous workflow within the constraints of an Android device, often used in a patient's home with limited time and attention.</p>
+    </div>
+
+    <!-- APPROACH -->
+    <div class="case-section">
+      <h2>Approach</h2>
+      <p>The design process was grounded in fieldwork and clinical co-creation. Working with Philips health specialists and care providers, I mapped the end-to-end workflow from scheduling through post-visit documentation.</p>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="process-step__num">01</div>
+          <div class="process-step__label">Discover</div>
+          <div class="process-step__desc">Field research · Clinical workflows</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">02</div>
+          <div class="process-step__label">Define</div>
+          <div class="process-step__desc">Flow mapping · Risk taxonomy</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">03</div>
+          <div class="process-step__label">Design</div>
+          <div class="process-step__desc">Prototype · Bluetooth UX</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">04</div>
+          <div class="process-step__label">Validate</div>
+          <div class="process-step__desc">Clinical testing · Iterate</div>
+        </div>
+      </div>
+
+      <p>A core design decision was structuring the app around the <strong>visit</strong> as the primary unit of work — not the patient record. Each visit had a clear sequence: review patient details, conduct examination, record measurements, and submit. This mirrored the mental model of the care provider and reduced cognitive load in the field.</p>
+
+      <figure class="case-image">
+        <img src="../assets/images/uploads/2018/12/1.jpg" alt="User flow — capturing vitals with and without device pairing">
+        <figcaption>End-to-end flow: patient list → visit details → examination → Bluetooth vitals capture → assessment survey</figcaption>
+      </figure>
+    </div>
+
+    <!-- SOLUTION -->
+    <div class="case-section">
+      <h2>The Solution</h2>
+      <p>The app was designed around three primary experiences:</p>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2rem; margin-bottom:0.5rem;">Visit Management</h3>
+      <p>A chronological visit list showing today's scheduled patients, each surfacing CHF risk level (High / Medium) and visit status at a glance. High-risk patients were visually differentiated to allow providers to triage without opening individual records.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2018/12/CP-Doctor-App-Designs_Page_01.png" alt="Patient visit list">
+          <figcaption>Visit list — CHF risk levels surfaced on each patient card</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2018/12/CP-Doctor-App-Designs_Page_09.png" alt="Visit details screen">
+          <figcaption>Visit details — structured workflow with video call integration</figcaption>
+        </figure>
+      </div>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2.5rem; margin-bottom:0.5rem;">Vitals Recording with Bluetooth Pairing</h3>
+      <p>One of the most technically challenging aspects was designing the Bluetooth device pairing experience to feel seamless mid-examination. The UI was designed to handle the full range of states: paired device auto-fill, manual entry fallback when pairing failed, and offline mode. Care providers could connect to blood pressure monitors, SpO2 sensors, thermometers, and weight scales — with measurements auto-populating the examination form on successful pairing.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2018/12/CP-Doctor-App-Designs_Page_15.png" alt="Vital measurements device connection screen">
+          <figcaption>Bluetooth device pairing — connect to clinical measurement devices</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2018/12/CP-Doctor-App-Designs_Page_16.png" alt="Examination recording screen">
+          <figcaption>Examination screen — vitals recorded and auto-filled from paired devices</figcaption>
+        </figure>
+      </div>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2.5rem; margin-bottom:0.5rem;">CHF Risk Assessment</h3>
+      <p>At the conclusion of each visit, the app guided care providers through a structured assessment survey. Responses were mapped to the CHF risk taxonomy, automatically generating a risk level that persisted on the patient's record and informed scheduling priority for follow-up visits.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2018/12/CP-Doctor-App-Designs_Page_19.png" alt="Assessment survey screen">
+          <figcaption>Post-examination assessment — structured survey mapped to CHF risk model</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2018/12/CP-Doctor-App-Designs_Page_20.png" alt="Patient information screen">
+          <figcaption>Patient information — medical records and demographics in a single view</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- OUTCOME -->
+    <div class="case-section">
+      <h2>Outcome</h2>
+      <p>The Philips Connected Pulse AHA App brought clinical-grade care coordination to home visit workflows across three global markets. Key outcomes:</p>
+      <ul>
+        <li>Reduced documentation time per visit through Bluetooth auto-fill and structured examination flows.</li>
+        <li>Standardised CHF risk assessment across all care providers, enabling consistent clinical decision-making.</li>
+        <li>Designed to function reliably offline, ensuring no data loss in low-connectivity field conditions.</li>
+        <li>Delivered as part of Philips' broader Connected Health platform strategy targeting emerging markets.</li>
+      </ul>
+    </div>
+
+    <div class="case-quote">
+      <p>"Healthcare design demands both precision and empathy — the user is under pressure, the stakes are real, and the interface has no room for ambiguity."</p>
+    </div>
+
+    <!-- NAV -->
+    <div style="display:flex; justify-content:space-between; align-items:center; padding-top:3rem; border-top:1px solid var(--gray-200);">
+      <a href="../index.html#work" class="btn btn--ghost">← All Work</a>
+      <a href="oracle-plm.html" class="btn btn--primary">Next: Oracle PLM Mobile →</a>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <p class="footer__name">Srichand Manoor</p>
+          <p>User Experience Design Leader · srichandm@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -336,6 +336,9 @@ p { color: var(--gray-600); }
   border-radius: var(--radius-lg);
   overflow: hidden;
   transition: box-shadow var(--transition);
+  display: block;
+  text-decoration: none;
+  color: inherit;
 }
 .work-card:hover { box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
 .work-card__img { aspect-ratio: 16/9; overflow: hidden; background: var(--gray-100); }

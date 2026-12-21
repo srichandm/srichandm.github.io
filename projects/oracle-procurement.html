@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oracle Procurement Cloud — Srichand Manoor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo"><span class="nav__logo-name">Srichand Manoor</span><span class="nav__logo-sub">Design · Leadership</span></a>
+      <ul class="nav__links">
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#leadership">Leadership</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../assets/Srichand_Resume.pdf" target="_blank" class="nav__cta">Resume</a></li>
+      </ul>
+      <button class="nav__burger" aria-label="Toggle menu" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CASE HERO -->
+  <div class="case-hero">
+    <a href="../index.html#work" class="case-hero__back">← Back to Work</a>
+    <div class="case-hero__meta">
+      <span class="tag">Oracle</span>
+      <span class="tag">Lead Designer</span>
+      <span class="tag">Enterprise · Mobile</span>
+    </div>
+    <h1>Oracle Self-Service <mark>Procurement</mark></h1>
+    <p class="case-hero__lead">Redesigned Oracle's self-service procurement experience for mobile — from search and category browsing through cart, comparison, and checkout. A research-led redesign informed by competitive analysis across Coupa, SAP Ariba, Tradeshift, and Basware.</p>
+    <dl class="case-hero__stats">
+      <div><dt>Role</dt><dd>Lead Designer</dd></div>
+      <div><dt>Platform</dt><dd>Mobile · iOS</dd></div>
+      <div><dt>Domain</dt><dd>Procurement Cloud</dd></div>
+      <div><dt>Context</dt><dd>Oracle Cloud Applications</dd></div>
+    </dl>
+  </div>
+
+  <!-- HERO IMAGE -->
+  <div style="max-width:1180px; margin: 0 auto; padding: 0 1.5rem;">
+    <figure class="case-image">
+      <img src="../assets/images/uploads/2018/04/landingnew.png" alt="Oracle Self-Service Procurement — landing page design">
+      <figcaption>Oracle Self-Service Procurement — redesigned landing experience with annotated UX rationale</figcaption>
+    </figure>
+  </div>
+
+  <div class="case-body">
+
+    <!-- OVERVIEW -->
+    <div class="case-section">
+      <h2>Overview</h2>
+      <p>Oracle Procurement Cloud's Self-Service Procurement module allows employees across enterprise organisations to request goods and services without going through the procurement department directly. The existing experience was designed for desktop and had accumulated complexity over years of incremental additions — it was difficult to navigate, inconsistent across categories, and required too many steps to complete a simple purchase request.</p>
+      <p>I led the redesign of the mobile Self-Service Procurement experience, starting from first principles: what does an employee actually need to do, and what does the best version of that experience look like on a phone?</p>
+    </div>
+
+    <!-- CHALLENGE -->
+    <div class="case-section">
+      <h2>The Challenge</h2>
+      <p>Self-service procurement sits at the intersection of several competing priorities:</p>
+      <ul>
+        <li><strong>Users</strong> want to find what they need quickly, understand their requisition status, and avoid approval delays.</li>
+        <li><strong>Procurement teams</strong> need visibility into spend, supplier compliance, and contract usage.</li>
+        <li><strong>Organisations</strong> need to enforce purchasing policies without creating a frustrating experience that drives employees to work around the system.</li>
+      </ul>
+      <p>On mobile, the challenge was compounded by the need to handle both <strong>catalogue items</strong> (from contracted suppliers) and <strong>non-catalogue requests</strong> (NCR — free-form purchases outside the catalogue) within a single, coherent experience.</p>
+    </div>
+
+    <!-- APPROACH -->
+    <div class="case-section">
+      <h2>Approach</h2>
+      <p>I began with a thorough competitive analysis of the leading procurement platforms — Coupa, SAP Ariba, Tradeshift, and Basware — evaluating each against a features matrix covering search, filters, comparison, detail pages, user ratings, recommendations, non-catalogue requests, notifications, order status, and analytics.</p>
+
+      <figure class="case-image">
+        <img src="../assets/images/uploads/2018/04/comp_analysis.png" alt="Competitive features matrix">
+        <figcaption>Competitive analysis — features matrix across Coupa, SAP Ariba, Tradeshift, Basware, and Aquilire</figcaption>
+      </figure>
+
+      <figure class="case-image">
+        <img src="../assets/images/uploads/2018/04/ssp-competitors.png" alt="Competitor screenshots">
+        <figcaption>Competitor experience review — interface patterns across leading procurement platforms</figcaption>
+      </figure>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="process-step__num">01</div>
+          <div class="process-step__label">Research</div>
+          <div class="process-step__desc">Competitive analysis · User interviews</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">02</div>
+          <div class="process-step__label">Map</div>
+          <div class="process-step__desc">Flow mapping · Priority hierarchy</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">03</div>
+          <div class="process-step__label">Design</div>
+          <div class="process-step__desc">Annotated wireframes · Interaction specs</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">04</div>
+          <div class="process-step__label">Test</div>
+          <div class="process-step__desc">Concept validation · Iteration</div>
+        </div>
+      </div>
+
+      <p>Competitive analysis revealed a consistent pattern: the best procurement UX treated <strong>search as the primary action</strong> — not category browsing — placing the search bar at the top of every screen. I brought this insight into the Oracle redesign along with several missing capabilities: product comparison, wishlist, and order status visibility on the landing page.</p>
+    </div>
+
+    <!-- SOLUTION -->
+    <div class="case-section">
+      <h2>The Solution</h2>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2rem; margin-bottom:0.5rem;">Landing Page</h3>
+      <p>The redesigned landing page was structured around a clear hierarchy of user needs. Search was placed at the top with high contrast. Below it, top categories enabled quick browsing for users who preferred to explore. Recent Requisitions surfaced in-progress orders with status (Approved, Pending, Rejected) — the most time-sensitive information for a returning user. Recently Viewed Items provided quick re-access without search. A persistent floating action button launched Non-Catalogue Request forms at any time.</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2018/04/landingnew.png" alt="Landing page wireframe with annotations">
+          <figcaption>Landing page — annotated wireframe showing information hierarchy rationale</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2018/04/landings.png" alt="Alternative landing page concept">
+          <figcaption>Alternate concept — category-first layout for browse-oriented users</figcaption>
+        </figure>
+      </div>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2.5rem; margin-bottom:0.5rem;">Search Results</h3>
+      <p>Search results used a card-based layout showing product image, name, supplier, and price. Each card surfaced an Add to Cart action and a Visit Supplier's Site option for punchout items — a key distinction in enterprise procurement where catalogue and punchout items co-exist. Status-colour coding (green/amber/red) on requisition cards made the approval pipeline legible at a glance without opening individual records.</p>
+
+      <figure class="case-image">
+        <img src="../assets/images/uploads/2018/04/resultsnew.png" alt="Search results page">
+        <figcaption>Search results — catalogue items with cart actions and punchout supplier links</figcaption>
+      </figure>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2.5rem; margin-bottom:0.5rem;">Cart &amp; Checkout</h3>
+      <p>The cart experience simplified the checkout flow — the most common friction point in enterprise procurement. Policies that required additional approvals were surfaced inline rather than discovered at submission, reducing rejection cycles and educating users on procurement policy without burdening the procurement team.</p>
+
+      <figure class="case-image">
+        <img src="../assets/images/uploads/2018/04/cart.png" alt="Cart and checkout experience">
+        <figcaption>Cart — policy-aware checkout with inline approval path visibility</figcaption>
+      </figure>
+    </div>
+
+    <!-- OUTCOME -->
+    <div class="case-section">
+      <h2>Outcome</h2>
+      <p>The redesigned Self-Service Procurement experience addressed the core friction points identified in research and competitive analysis:</p>
+      <ul>
+        <li>Search-first architecture reduced time-to-find across both catalogue and punchout item types.</li>
+        <li>Requisition status surfaced on the landing page eliminated the need for employees to navigate to a separate tracking screen.</li>
+        <li>Inline policy visibility in cart reduced approval rejection cycles.</li>
+        <li>The competitive analysis findings directly influenced Oracle's procurement product roadmap, adding comparison, wishlist, and improved NCR flows as prioritised features.</li>
+      </ul>
+    </div>
+
+    <div class="case-quote">
+      <p>"Enterprise procurement doesn't have to feel like filling out a form. It should feel like shopping — with just enough guardrails to keep the organisation compliant."</p>
+    </div>
+
+    <!-- NAV -->
+    <div style="display:flex; justify-content:space-between; align-items:center; padding-top:3rem; border-top:1px solid var(--gray-200);">
+      <a href="oracle-plm.html" class="btn btn--ghost">← Oracle PLM Mobile</a>
+      <a href="../index.html#work" class="btn btn--primary">Back to All Work →</a>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <p class="footer__name">Srichand Manoor</p>
+          <p>User Experience Design Leader · srichandm@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
