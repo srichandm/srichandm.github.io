@@ -548,7 +548,58 @@ p { color: var(--gray-600); }
 .process-step__desc { font-size: 0.75rem; color: var(--gray-400); margin-top: 0.25rem; }
 
 /* ===========================
-   FADE IN ANIMATIONS
+   AUTH OVERLAY
+=========================== */
+#auth-overlay {
+  position: fixed; inset: 0; z-index: 999;
+  background: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  padding: 2rem;
+}
+.auth-box {
+  max-width: 400px; width: 100%;
+  text-align: center;
+}
+.auth-logo {
+  font-weight: 700; font-size: 1rem;
+  background: var(--black); color: var(--white);
+  width: 2.4rem; height: 2.4rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: var(--radius);
+  margin-bottom: 1.5rem;
+}
+.auth-box h2 { margin-bottom: 0.5rem; }
+.auth-sub { font-size: 0.9rem; color: var(--gray-400); margin-bottom: 2rem; }
+.auth-sub a { color: var(--black); text-decoration: underline; }
+.auth-field {
+  display: flex; gap: 0.5rem;
+}
+.auth-field input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  font-size: 0.95rem; font-family: var(--font);
+  outline: none;
+  transition: border-color var(--transition);
+}
+.auth-field input:focus { border-color: var(--black); }
+.auth-field button {
+  padding: 0.75rem 1.5rem;
+  background: #F0AB00; color: var(--black);
+  border: none; border-radius: var(--radius);
+  font-weight: 600; font-size: 0.95rem;
+  cursor: pointer; font-family: var(--font);
+  transition: background var(--transition);
+}
+.auth-field button:hover { background: #d99500; }
+.auth-error {
+  margin-top: 0.75rem;
+  font-size: 0.85rem; color: #c0392b;
+  min-height: 1.2em;
+}
+
+
 =========================== */
 .fade-in {
   opacity: 0;
