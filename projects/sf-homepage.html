@@ -35,12 +35,12 @@
       <span class="tag">Enterprise HR</span>
     </div>
     <h1>SAP SuccessFactors <mark>HomePage</mark></h1>
-    <p class="case-hero__lead">Redesigned the homepage experience used by 200M+ users daily across the HXM product suite — contextual, dynamic, and built on deep user research across varied demographics.</p>
+    <p class="case-hero__lead">Redesigned the homepage experience used by 200M+ users daily across the HXM product suite — contextual, dynamic, and built on deep user research. Not a UI refresh. A ground-up reimagination.</p>
     <dl class="case-hero__stats">
       <div><dt>Role</dt><dd>Design Lead / Strategist</dd></div>
-      <div><dt>Team</dt><dd>4 IxD · 1 UX Research · 1 Visual Design</dd></div>
+      <div><dt>Team</dt><dd>IxD · UX Research · Visual Design · PM</dd></div>
       <div><dt>Locations</dt><dd>Bangalore · Shanghai · Palo Alto</dd></div>
-      <div><dt>Impact</dt><dd>200M+ daily users</dd></div>
+      <div><dt>Impact</dt><dd>200M+ daily users · Live 2H 2020</dd></div>
     </dl>
   </div>
 
@@ -48,7 +48,7 @@
   <div style="max-width:1180px; margin: 0 auto; padding: 0 1.5rem;">
     <figure class="case-image">
       <img src="../assets/images/uploads/2020/12/homepave.png" alt="SAP SuccessFactors Homepage final design">
-      <figcaption>Redesigned SAP SuccessFactors Homepage — desktop and mobile</figcaption>
+      <figcaption>Redesigned SAP SuccessFactors Homepage — desktop and mobile, live from 2H 2020</figcaption>
     </figure>
   </div>
 
@@ -57,106 +57,242 @@
     <!-- OVERVIEW -->
     <div class="case-section">
       <h2>Overview</h2>
-      <p>The SAP SuccessFactors HomePage is the entry point for the entire HXM suite — the place where over 200 million users start their workday. This project was a result of an iterative design process that consisted of multiple sprints, a series of user research studies, and close cross-functional collaboration across teams in Bangalore, Shanghai, and Palo Alto.</p>
-      <p>I led the design as the Design Lead/Strategist, working in a core team of 4 Interaction Designers, 1 User Researcher, 1 Visual Designer, 2 Product Managers, 1 Architect, User Assistance specialists, and Accessibility Specialists.</p>
+      <p>The SAP SuccessFactors HomePage is the entry point for the entire HXM suite — the place where over 200 million users start their workday. It was also one of the most politically complex, technically constrained, and cross-functionally entangled projects I've led.</p>
+      <p>I played a hybrid role as Design Lead, Strategist, and Architect — planning the work, running design sprints, ideating with the team, and defining the product roadmap. The core team was five: Design Lead/Strategist (me), Interaction Designer, User Researcher, Visual Designer, and Program Manager — with extended collaboration across product managers, engineering, user assistance, and accessibility specialists spanning Bangalore, Shanghai, and Palo Alto.</p>
+      <p>The brief was simple to state: redesign the homepage. The reality was much harder. Over ten years of product history, unmanageable customer configurations, and deeply entangled cross-product dependencies made this less of a redesign and more of a rethink from first principles.</p>
     </div>
 
     <!-- CHALLENGE -->
     <div class="case-section">
       <h2>The Challenge</h2>
-      <p>The redesign had to address inter-woven problems coming from user, technology, business, and visual design needs simultaneously.</p>
+      <p>The old homepage worked — in the sense that it existed. But it had evolved into something complex, task-centric, and increasingly hard to maintain:</p>
       <ul>
-        <li>Our customers and business usage had grown exponentially, but the old setup was not optimised to take care of their diversifying needs.</li>
-        <li>Old code resulted in slower development time and prevented us from quickly iterating on adding new features to support expanding business needs.</li>
-        <li>From a purely visual perspective, the old style didn't feel like a holistic product experience within SAP. It was going to fall apart soon if we didn't reimagine the system.</li>
+        <li>It had grown more complex and task-centred over time, losing sight of the user's mental model.</li>
+        <li>Unmanageable customer configurations and custom data made the existing IA brittle and inconsistent across deployments.</li>
+        <li>The structure was disorganised — navigation models were inconsistent, behaviours unpredictable.</li>
+        <li>Data model complexities had been driving design decisions rather than the other way around.</li>
+        <li>The visual language was out of step with SAP's broader Fiori system, creating a fragmented product feel.</li>
       </ul>
-      <p>The product goal was to design an Enterprise HR Solution that works seamlessly across the HXM product suite, with an experience that is <strong>user-centred and context-aware</strong>.</p>
+      <p>The goal was not to rework existing flows or optimise the current UI. It was to <strong>think bottom-up and reimagine in a true sense</strong> — without legacy constraints, while not ignoring what genuinely worked for users today.</p>
 
       <div class="case-image-grid">
         <figure>
           <img src="../assets/images/uploads/2020/12/oldUI.png" alt="Old SuccessFactors Homepage UI">
-          <figcaption>The old homepage — fragmented, role-agnostic</figcaption>
+          <figcaption>The old homepage — complex, task-centric, inconsistent</figcaption>
         </figure>
         <figure>
-          <img src="../assets/images/uploads/2020/12/screencapture-performancemanager5-successfactors-eu-sf-home-2020-12-15-11_56_26.png" alt="Current SuccessFactors Homepage">
-          <figcaption>Redesigned homepage — contextual and dynamic</figcaption>
+          <img src="../assets/images/uploads/2020/12/screencapture-performancemanager5-successfactors-eu-sf-home-2020-12-15-11_56_26.png" alt="Redesigned SuccessFactors Homepage">
+          <figcaption>Redesigned homepage — contextual, dynamic, role-aware</figcaption>
         </figure>
+      </div>
+    </div>
+
+    <!-- VISION -->
+    <div class="case-section">
+      <h2>Defining the Vision</h2>
+      <p>Before designing anything, I moderated Product Vision workshops using Mural with cross-product managers, fellow design leaders, and program managers. The goal was to define what the reimagined homepage should stand for — the product USP.</p>
+      <p>We landed on five pillars that would govern every design decision:</p>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="process-step__num">01</div>
+          <div class="process-step__label">Simple</div>
+          <div class="process-step__desc">Understands product usage</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">02</div>
+          <div class="process-step__label">Contextual</div>
+          <div class="process-step__desc">Understands user's context</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">03</div>
+          <div class="process-step__label">Smart</div>
+          <div class="process-step__desc">Understands user needs</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">04</div>
+          <div class="process-step__label">Efficient</div>
+          <div class="process-step__desc">Gets intended tasks done quickly</div>
+        </div>
+        <div class="process-step" style="max-width:160px;">
+          <div class="process-step__num">05</div>
+          <div class="process-step__label">Scalable</div>
+          <div class="process-step__desc">Considers future needs</div>
+        </div>
       </div>
     </div>
 
     <!-- APPROACH -->
     <div class="case-section">
       <h2>Approach</h2>
-      <p>Having over ten years of product history made it hard to untangle the complexities and other product dependencies. The design process followed a structured Get → Set → Test → Go framework.</p>
+      <p>The design process followed a structured <strong>Get → Set → Test → Go</strong> framework — adapted to fit the complexity of the problem. Each phase had defined outputs, review gates, and team responsibilities.</p>
 
       <div class="process-steps">
         <div class="process-step">
-          <div class="process-step__num">01</div>
-          <div class="process-step__label">Get</div>
-          <div class="process-step__desc">Gather · Evaluate · Plan</div>
+          <div class="process-step__num">Get</div>
+          <div class="process-step__label">Gather</div>
+          <div class="process-step__desc">Vision · Research · Personas · Stories · Scenarios · POVs · HMWs · Journeys</div>
         </div>
         <div class="process-step">
-          <div class="process-step__num">02</div>
-          <div class="process-step__label">Set</div>
-          <div class="process-step__desc">Ideate · Prototype</div>
+          <div class="process-step__num">Set</div>
+          <div class="process-step__label">Ideate</div>
+          <div class="process-step__desc">Storyboards · Wireframes · Concept Prototypes</div>
         </div>
         <div class="process-step">
-          <div class="process-step__num">03</div>
-          <div class="process-step__label">Test</div>
-          <div class="process-step__desc">Validate · Iterate</div>
+          <div class="process-step__num">Test</div>
+          <div class="process-step__label">Validate</div>
+          <div class="process-step__desc">Concept Validation · Usability Tests · Design Advisory</div>
         </div>
         <div class="process-step">
-          <div class="process-step__num">04</div>
-          <div class="process-step__label">Go</div>
-          <div class="process-step__desc">Spec · Build</div>
+          <div class="process-step__num">Go</div>
+          <div class="process-step__label">Build</div>
+          <div class="process-step__desc">Visual Design · UI Specs · Dev Handoff · Support</div>
         </div>
       </div>
 
-      <p>The first design sprint went into interviewing multiple users across varied demographics, analysing data, and collaborating with the sales and customer support teams to truly understand the root problem and core needs.</p>
-      <p>With data comes insights. Good insights bring opportunities for better experiences. It boils down to what we do with it and how we synthesise it. Here's how I made it more meaningful to us:</p>
+      <p>Rather than starting with wireframes, the team invested heavily in the <strong>Get</strong> phase — building shared understanding before a single screen was drawn. I structured the research synthesis as a chain: each output fed directly into the next.</p>
       <ul>
         <li>Personas driven by user research</li>
         <li>A story driven by personas and situations</li>
         <li>Scenarios driven by the story</li>
-        <li>Users perspective driven by scenarios</li>
-        <li>Journeys driven by users perspective</li>
+        <li>User perspectives (POVs and HMWs) driven by scenarios</li>
+        <li>Journeys driven by user perspectives</li>
         <li>Storyboards driven by user journeys</li>
       </ul>
-      <p>Worked with product areas across the suite to capture numerous user stories and dependencies to plan a design roadmap. Moderated multiple Concept Validation sessions with customers to capture feedback and iterate on designs.</p>
 
       <div class="case-image-grid">
         <figure>
-          <img src="../assets/images/uploads/2020/12/personas.png" alt="User Personas">
-          <figcaption>User personas built from primary research</figcaption>
+          <img src="../assets/images/uploads/2020/12/personas.png" alt="User personas">
+          <figcaption>Personas built from primary research — Individual Contributors and Managers across all industries and payroll types</figcaption>
         </figure>
         <figure>
-          <img src="../assets/images/uploads/2020/12/stories.png" alt="Storyboards">
-          <figcaption>Story-driven scenarios for the new experience</figcaption>
+          <img src="../assets/images/uploads/2020/12/stories.png" alt="Story-driven scenarios">
+          <figcaption>Scenarios mapped to key life situations — new employee, relocation, role change, contract to permanent</figcaption>
         </figure>
+      </div>
+    </div>
+
+    <!-- THE STORY -->
+    <div class="case-section">
+      <h2>The Story That Drove the Design</h2>
+      <p>With personas and situations defined, we needed a narrative that would make them real. I rely on what I call <em>informed intuition</em> — connecting design problems to something human and familiar. This one came to me while watching Finding Nemo.</p>
+
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; margin: 2rem 0;">
+        <figure style="margin:0;">
+          <img src="../assets/images/uploads/2020/12/finding_nemo-HD.jpg" alt="Finding Nemo — the story inspiration" style="border-radius:8px; width:100%;">
+          <figcaption>Informed intuition — the story came while watching Finding Nemo</figcaption>
+        </figure>
+        <div>
+          <h3 style="font-size:1.1rem; font-weight:600; margin-bottom:0.75rem;">The Acquisition</h3>
+          <p style="font-size:0.95rem; font-style:italic; color:var(--gray-600); margin-bottom:1rem;">"Small Fish Automotive has been in the headlines this week about its acquisition by Shark Pvt Ltd. There has been a lot of consolidation of staff as part of the business alignment process. A lot of happy faces and anxious ones too."</p>
+          <p style="font-size:0.95rem;">Four characters — Michel, Marisa, Rita, and Jessica — each navigate this change using the HomePage. The story put our personas into five real, high-stakes situations that covered the breadth of the HXM suite: onboarding, role transitions, payroll changes, compliance, and team reorganisation.</p>
+          <p style="font-size:0.95rem;">I tasked the team to split up and exhaust scenarios until they became redundant — that was how we knew we'd covered 80% of real user situations.</p>
+        </div>
       </div>
 
       <figure class="case-image">
-        <img src="../assets/images/uploads/2020/12/Userflows.png" alt="User Flows">
-        <figcaption>User flows mapped across the HXM suite product areas</figcaption>
+        <img src="../assets/images/uploads/2020/12/stories-copy.png" alt="Story-driven scenarios document">
+        <figcaption>Scenarios driven by The Acquisition — POVs and HMWs mapped to each character's situation</figcaption>
+      </figure>
+    </div>
+
+    <!-- USER FLOWS -->
+    <div class="case-section">
+      <h2>From Stories to Design Triggers</h2>
+      <p>The user journeys generated from POVs and HMWs revealed a critical insight: users reached the homepage from four fundamentally different intent states. These became our four <strong>design triggers</strong>:</p>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="process-step__num">01</div>
+          <div class="process-step__label">Search</div>
+          <div class="process-step__desc">Results driven by context — not just keywords</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">02</div>
+          <div class="process-step__label">Assistant</div>
+          <div class="process-step__desc">Conversational UI — Digital Assistant for guided tasks</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">03</div>
+          <div class="process-step__label">Signals</div>
+          <div class="process-step__desc">Notifications &amp; Recommendations driven by AI and ML</div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">04</div>
+          <div class="process-step__label">Navigate</div>
+          <div class="process-step__desc">Navigation inspired by overall product architecture</div>
+        </div>
+      </div>
+
+      <figure class="case-image">
+        <img src="../assets/images/uploads/2020/12/Userflows.png" alt="User flows mapped across HXM suite">
+        <figcaption>User flows mapped to design triggers across product areas — the foundation for the homepage IA</figcaption>
       </figure>
     </div>
 
     <!-- IDEATION -->
     <div class="case-section">
-      <h2>Ideation &amp; Process</h2>
+      <h2>Ideation</h2>
+      <p>With the triggers identified, ideation started in earnest. I ran the team through exhaustive whiteboarding sessions, storyboarding each trigger path. The brief to the team: explore freely, go wide, and don't self-censor. We generated more concepts than we could build — which was exactly the point.</p>
+
       <figure class="case-image">
-        <img src="../assets/images/uploads/2020/12/Ideation-Process.png" alt="Ideation Process">
-        <figcaption>Ideation process — from whiteboard sessions to refined wireframes</figcaption>
+        <img src="../assets/images/uploads/2020/12/Ideation-Process.png" alt="Ideation process">
+        <figcaption>Whiteboarding sessions — triggering ideas across all four design triggers and user scenarios</figcaption>
       </figure>
 
       <div class="case-image-grid">
         <figure>
-          <img src="../assets/images/uploads/2020/12/ideation.png" alt="Ideation Work">
-          <figcaption>Early ideation explorations</figcaption>
+          <img src="../assets/images/uploads/2020/12/ideation.png" alt="Ideation explorations">
+          <figcaption>Wide ideation — multiple layout and interaction directions explored</figcaption>
         </figure>
         <figure>
-          <img src="../assets/images/uploads/2020/12/process-1.png" alt="Design Process">
-          <figcaption>Iterative design refinements across sprints</figcaption>
+          <img src="../assets/images/uploads/2020/12/ideation-1.png" alt="More ideation concepts">
+          <figcaption>Concept directions emerging from storyboard-driven ideation</figcaption>
+        </figure>
+      </div>
+
+      <p>After exhaustive whiteboarding, we converged on a focused concept prototype — research-driven, not MVP-driven. The first release was not primarily about minimum features; it was about the features users had told us they needed most.</p>
+    </div>
+
+    <!-- CONCEPT VALIDATION -->
+    <div class="case-section">
+      <h2>Concept Validation</h2>
+      <p>I worked with the User Researcher to plan and execute concept validation sessions with four key user profiles:</p>
+      <ul>
+        <li>Employees with varied experience levels</li>
+        <li>First-time Managers</li>
+        <li>Mid-level Managers</li>
+        <li>Experienced Individual Contributors</li>
+      </ul>
+      <p>Feedback from testing was directionally positive and clarified four priority enhancements for the next iteration:</p>
+      <ul>
+        <li><strong>Urgent Cards</strong> — users needed a way to surface time-sensitive actions quickly</li>
+        <li><strong>Favourites</strong> — bookmarking most-used actions and tools</li>
+        <li><strong>Daily Card Management</strong> — drag, pin, and dismiss for continuous engagement</li>
+        <li><strong>Search + Digital Assistant</strong> — smart search with conversational fallback</li>
+      </ul>
+    </div>
+
+    <!-- DESIGN SYSTEM -->
+    <div class="case-section">
+      <h2>Defining the Design Core</h2>
+      <p>Based on the validation feedback, I defined two foundational design elements that would remain the single source of truth for the entire homepage experience:</p>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2rem; margin-bottom:0.75rem;">Information Architecture</h3>
+      <p>The IA was structured around two layers: a <strong>Context-Based Information layer</strong> (Engagement Cards, recommendations, dynamic content — driven by user role, time, and situation) sitting above a <strong>Static Personalised Profile layer</strong> (org info, basic employee data, projects). This kept the most dynamic and actionable content prominent without burying identity information.</p>
+
+      <h3 style="font-size:1.1rem; font-weight:600; margin-top:2rem; margin-bottom:0.75rem;">Engagement Card Anatomy — Bite, Snack, Meal</h3>
+      <p>Cards were the primary UX primitive. I defined a progressive disclosure model inspired by food — contextual, bite-sized content on the card surface; on-demand detail in an expanded snack view; and full task completion in the decisive meal (the product pillar page). This model became a template used across all product teams contributing cards to the homepage.</p>
+      <p>The card system covered five types: <strong>FYA</strong> (For Your Action), <strong>FYG</strong> (For Your Guidance), <strong>FYI</strong> (For Your Information), <strong>Social</strong> (celebratory and recognition), and <strong>Organisational</strong> (org updates and news).</p>
+
+      <div class="case-image-grid">
+        <figure>
+          <img src="../assets/images/uploads/2020/12/image.png" alt="Engagement Card anatomy and interactions">
+          <figcaption>Engagement Card anatomy — content layers and interaction model defined for all product teams</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/images/uploads/2020/12/process.png" alt="Card design system process">
+          <figcaption>Card structure guidelines — a scalable system for cross-product contributions</figcaption>
         </figure>
       </div>
     </div>
@@ -164,29 +300,49 @@
     <!-- SOLUTION -->
     <div class="case-section">
       <h2>The Solution</h2>
-      <p>Designed a reimagined Homepage Experience that was contextual to the users with dynamic content — driven by user personas, employee profile, time of the day, month, and year.</p>
-      <ul>
-        <li><strong>Information Architecture:</strong> Defined an IA that 'focuses on the users and their needs' rather than product organisation.</li>
-        <li><strong>Quick Actions:</strong> Introduced the concept of Quick Actions to enable users to accomplish tasks without navigating away to respective product apps.</li>
-        <li><strong>Engagement Cards:</strong> Introduced Engagement Cards that bring the most relevant tasks and information from various product areas to one place. Also defined the card anatomy.</li>
-        <li><strong>Guidelines:</strong> Defined rules and guidelines for customers to ensure the usability and scalability of the product.</li>
-        <li><strong>Working Model:</strong> Defined a working model for product teams to collaborate and contribute user stories to enable the product to mature and succeed.</li>
-      </ul>
+      <p>The first beta was driven by research, not minimum viability. It shipped across two platform layers simultaneously — web (following SAP Fiori guidelines) and mobile (following Apple HIG and Google Material Design).</p>
+
+      <figure class="case-image">
+        <img src="../assets/images/uploads/2020/12/Screenshot-2020-12-16-at-12.53.22-PM.png" alt="SuccessFactors Homepage beta — web and mobile">
+        <figcaption>First beta — web and mobile, built on SAP Fiori, Apple HIG and Google Material Design guidelines</figcaption>
+      </figure>
 
       <div class="case-image-grid">
         <figure>
-          <img src="../assets/images/uploads/2020/12/image.png" alt="Homepage Solution Detail">
-          <figcaption>Engagement Card anatomy and interactions</figcaption>
+          <img src="../assets/images/uploads/2020/12/image-1.png" alt="Homepage mobile experience">
+          <figcaption>Mobile homepage — contextual cards, quick actions, digital assistant</figcaption>
         </figure>
         <figure>
-          <img src="../assets/images/uploads/2020/12/image-1.png" alt="Homepage Solution Mobile">
-          <figcaption>Mobile-first consideration for the homepage</figcaption>
+          <img src="../assets/images/uploads/2020/12/image-6.png" alt="Homepage web experience detail">
+          <figcaption>Web homepage — engagement cards, approvals, and org updates in a unified feed</figcaption>
         </figure>
       </div>
+
+      <p>Key design decisions in the final solution:</p>
+      <ul>
+        <li><strong>Quick Actions:</strong> Mini-apps enabling task completion without navigating away from the homepage.</li>
+        <li><strong>For You Today:</strong> Dynamic card feed driven by role, profile, time of day, and context — not static links.</li>
+        <li><strong>Approvals:</strong> Surfaced directly on the homepage with inline Decline/Approve actions — removing the need to navigate to approval flows for routine decisions.</li>
+        <li><strong>Digital Assistant:</strong> Integrated search and conversational UI for users who didn't know exactly what they needed.</li>
+        <li><strong>Organisational Updates:</strong> Company news and celebratory content kept employees informed without competing with task-critical content.</li>
+      </ul>
+    </div>
+
+    <!-- OUTCOME -->
+    <div class="case-section">
+      <h2>Outcome</h2>
+      <p>After multiple beta releases and design advisory sessions with customers across markets, the new SAP SuccessFactors HomePage went live globally in 2H 2020. The launch was covered in SAP's official news channels as part of <em>"Advancing HXM with New SAP SuccessFactors Innovations."</em></p>
+      <ul>
+        <li>Shipped to 200M+ daily users across the global customer base.</li>
+        <li>First homepage experience driven by research and design — not by minimum technical viability.</li>
+        <li>Engagement Card system adopted by multiple product areas as a cross-suite content contribution model.</li>
+        <li>Working model defined for product teams to contribute to and govern the homepage at scale.</li>
+        <li>Established a design roadmap and guidelines that have continued to shape the homepage evolution beyond the initial release.</li>
+      </ul>
     </div>
 
     <div class="case-quote">
-      <p>"Design the simplest possible thing first and prove that we need complexity, before adding it."</p>
+      <p>"The idea of reimagining isn't about reworking flows or optimising existing UIs — it's about thinking bottom-up, free from legacy constraints, while never ignoring what genuinely works for users today."</p>
     </div>
 
     <!-- NAV -->
@@ -202,7 +358,7 @@
       <div class="footer__inner">
         <div class="footer__left">
           <p class="footer__name">Srichand Manoor</p>
-          <p>UX Design Leader · @srichand</p>
+          <p>User Experience Design Leader · srichandm@gmail.com</p>
         </div>
       </div>
     </div>
